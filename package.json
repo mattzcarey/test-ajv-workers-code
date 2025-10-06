@@ -1,0 +1,25 @@
+{
+  "name": "test-ajv-workers",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest --watch false",
+    "dev": "wrangler dev",
+    "types": "wrangler types"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "0.9.10",
+    "@types/node": "^24.0.10",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4",
+    "wrangler": "4.22.0"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1"
+  }
+}
